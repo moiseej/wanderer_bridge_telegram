@@ -1,0 +1,12 @@
+services:
+  wanderer_bridge:
+    build: .
+    container_name: wanderer_bridge
+    command: ["python", "main.py", "/app/wanderer_bridge.conf"]
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ../logs/wanderer_bridge:/app/logs
