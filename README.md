@@ -9,6 +9,17 @@ and posts them to Telegram (yellow topic from config).
 - Config file `wanderer_bridge.conf` in this directory
 - Environment file `.env` with tokens
 
+## Server setup
+
+Run on your server:
+
+```bash
+mkdir -p ~/services
+cd ~/services
+git clone https://github.com/moiseej/wanderer_bridge_telegram.git
+cd wanderer_bridge_telegram
+```
+
 ## Environment
 
 Create `.env` in this directory:
@@ -46,7 +57,7 @@ event_type = rally_point_added #available options can be found in the Wanderer A
 docker compose up -d --build
 ```
 
-Run this command from the `wanderer_bridge` directory.
+Run this command from the `wanderer_bridge_telegram` directory.
 
 ## Stop
 
